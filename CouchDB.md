@@ -1,0 +1,1 @@
+En la siguiente wiki se demostrara el paso a paso de instalacion de CouchDB y levantarlo desde CMD o terminal
