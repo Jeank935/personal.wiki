@@ -12,15 +12,15 @@ http://127.0.0.1:5984/_utils/#login
 ## Dentro de COUCHDB
 ### Una vez ingresados dentro de CouchDB levantaremos CouchDB con Docker desde el CMD
 ### Abrimos el CMD  
-_(Ojo: Usaremos el puerto 5985 en tu máquina para que no choque con la instalación tradicional que ya está usando el 5984)._  
-y correremos este comando dentro del CMD y antes de eso abriremos el docker desktop
+### _(Ojo: Usaremos el puerto 5985 en tu máquina para que no choque con la instalación tradicional que ya está usando el 5984)._  
+### y correremos este comando dentro del CMD y antes de eso abriremos el docker desktop
 ```java
 docker run -d --name couchdb-tarea -e COUCHDB_USER=admin -e COUCHDB_PASSWORD=admin123 -p 5985:5984 couchdb
 ```
 <img width="1454" height="451" alt="image" src="https://github.com/user-attachments/assets/7e1875a5-ed07-4b60-8ffb-262819acd692" />
 
-Dentro del pueto para verificar que lo hicimos todo correctmente
-abrimos el siguiente link:
+### Dentro del pueto para verificar que lo hicimos todo correctmente
+### abrimos el siguiente link:
 ```java
 http://127.0.0.1:5985/_utils/#
 ```
